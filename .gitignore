@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated outputs (vision)
+out/
+out_video/
+out_*/
+out_*.jpg
+vision/requirement/*.mp4
+
+# Android / Gradle (app)
+app/.gradle/
+app/.kotlin/
+app/build/
+app/app/build/
+app/core/build/
+app/local.properties
+app/.signing/
+.idea/
+*.iml
+
+# Go backend
+backend/server.exe
+backend/*.exe
+backend/bin/.env
+backend/bin/peeper
+backend/bin/peeper-api
+backend/bin/*.exe
+backend/bin/downloads/
+backend/bin/uploads/
+backend/bin/admin.sqlite3*

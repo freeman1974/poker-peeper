@@ -1,0 +1,18 @@
+server:
+  addr: "127.0.0.1:18080"
+  public_base_url: "https://peeper-api.yygame.biz"
+  read_timeout_seconds: 30
+  write_timeout_seconds: 30
+
+database:
+  max_open_conns: 20
+  max_idle_conns: 10
+  conn_max_lifetime_minutes: 3
+
+vision:
+  url: "http://127.0.0.1:18081"
+
+admin:
+  enabled: true
+  username: admin
+  title: "Peeper 管理后台"

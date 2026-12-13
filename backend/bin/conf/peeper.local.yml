@@ -1,0 +1,18 @@
+server:
+  addr: ":8080"
+  public_base_url: "http://127.0.0.1:8080"
+  read_timeout_seconds: 20
+  write_timeout_seconds: 20
+
+database:
+  max_open_conns: 10
+  max_idle_conns: 5
+  conn_max_lifetime_minutes: 3
+
+vision:
+  url: "http://127.0.0.1:18081"
+
+admin:
+  enabled: true
+  username: admin
+  title: "Peeper 管理后台"
